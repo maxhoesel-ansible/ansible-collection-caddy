@@ -41,6 +41,12 @@ Alternatively, you can also configure caddy with a Caddyfile by passing it to th
 - Used if `caddy_config_mode` is set to `Caddyfile`
 - Default: `""`
 
+##### `caddy_package_state`
+- Set to `latest` to upgrade the caddy package to the latest version on every run, `present` only installs it.
+- Caddy is restarted after an upgrade.
+- Does not affect the custom binary, see `caddy_custom_update_timer_enabled` for that.
+- Default: `present`
+
 
 ### Advanced Repository Configuration
 

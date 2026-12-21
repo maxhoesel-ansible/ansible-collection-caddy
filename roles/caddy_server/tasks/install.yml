@@ -9,6 +9,7 @@
 - name: Caddy is installed
   package:
     name: caddy
+    state: "{{ caddy_package_state }}"
     update_cache: true
   notify: Restart Caddy
 
