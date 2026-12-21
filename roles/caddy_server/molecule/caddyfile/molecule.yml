@@ -120,6 +120,7 @@ provisioner:
     group_vars:
       all:
         caddy_config_mode: Caddyfile
+        caddy_package_state: latest
         caddy_caddyfile: |
           localhost:80
 

@@ -38,6 +38,15 @@ argument_specs:
         description: Contents of the Caddyfile. Must be a string literal
         type: str
         default: ""
+      caddy_package_state:
+        description: >-
+          Set to C(latest) to upgrade the caddy package to the latest version on every run, C(present) only installs it.
+          Caddy is restarted after an upgrade. Does not affect the custom binary, see I(caddy_custom_update_timer_enabled) for that.
+        type: str
+        default: present
+        choices:
+          - present
+          - latest
       caddy_apt_repo_url:
         description: "A string containing the repo url for Debian hosts"
         default: "https://dl.cloudsmith.io/public/caddy/stable/deb/debian"
